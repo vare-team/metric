@@ -1,5 +1,3 @@
-import { request } from 'undici';
-
 /**
  *
  * @param category {string}
@@ -7,6 +5,6 @@ import { request } from 'undici';
  * @return {Promise<Record<string, number>>}
  */
 export default async function (category, days) {
-	const { body } = await request(`${process.env.API_URL}/${category}?days=${days}`);
-	return await body.json();
+	const response = await fetch(`${process.env.API_URL}/${category}?days=${days}`);
+	return await response.json();
 }

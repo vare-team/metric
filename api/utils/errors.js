@@ -217,7 +217,6 @@ class SystemError extends Error {
 }
 
 function asyncRoute(route) {
-	// eslint-disable-next-line no-console
 	return (req, res, next = console.error) => {
 		return Promise.resolve(route(req, res, next)).catch(e => next(e));
 	};

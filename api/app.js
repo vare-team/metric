@@ -7,7 +7,7 @@ import guilds from './routes/guilds.js';
 import routeToCategory from './middleware/route-to-category.js';
 import { initializeDbModels } from './utils/db.js';
 
-const port = Number(process.env.PORT) ?? 3000;
+const port = process.env.PORT || 3000;
 const app = express();
 
 logger.token('body', req => {
@@ -18,7 +18,7 @@ logger.token('body', req => {
 			return null;
 		}
 	} catch (e) {
-		return `Body parse error ${e?.message}` ?? e;
+		return `Body parse error ${e?.message ?? e}`;
 	}
 });
 

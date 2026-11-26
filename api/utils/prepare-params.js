@@ -48,7 +48,7 @@ export default (
 		} else {
 			try {
 				sortRules = JSON.parse(sort);
-				// eslint-disable-next-line no-empty
+				// eslint-disable-next-line
 			} catch (e) {}
 		}
 	}

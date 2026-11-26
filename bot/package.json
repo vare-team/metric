@@ -17,28 +17,37 @@
 		"lint:fix": "eslint . --fix"
 	},
 	"dependencies": {
-		"canvas": "^2.11.2",
-		"discord.js": "^14.11.0",
-		"undici": "^5.22.1"
+		"canvas": "^3.2.3",
+		"discord.js": "^14.28.1",
+		"undici": "^8.13.1"
 	},
 	"devDependencies": {
-		"eslint": "^8.43.0",
-		"eslint-config-prettier": "^8.8.0",
-		"eslint-plugin-prettier": "^4.2.1",
-		"nodemon": "^2.0.22",
-		"prettier": "^2.8.8"
+		"@eslint/js": "^10.0.1",
+		"eslint": "^10.15.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-prettier": "^5.5.7",
+		"globals": "^17.14.0",
+		"nodemon": "^3.1.14",
+		"prettier": "^3.10.1"
 	},
 	"optionalDependencies": {
-		"bufferutil": "^4.0.7",
+		"bufferutil": "^4.2.0",
 		"erlpack": "github:discord/erlpack",
-		"utf-8-validate": "^6.0.3",
-		"zlib-sync": "^0.1.8"
+		"utf-8-validate": "^6.1.0",
+		"zlib-sync": "^0.1.10"
 	},
 	"engines": {
 		"node": ">=16"
 	},
 	"bugs": {
-		"url": "https://github.com/vare-team/tescall/issues"
+		"url": "https://github.com/vare-team/metric/issues"
 	},
-	"homepage": "https://github.com/vare-team/tescall#readme"
+	"homepage": "https://github.com/vare-team/metric#readme",
+	"allowScripts": {
+		"bufferutil@4.2.0": true,
+		"canvas@3.2.3": true,
+		"fsevents@2.3.3": true,
+		"utf-8-validate@6.1.0": true,
+		"zlib-sync@0.1.10": true
+	}
 }

@@ -17,6 +17,7 @@
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.7",
+    "find-unused-exports": "^10.0.0",
     "globals": "^17.14.0",
     "nodemon": "^3.1.14",
     "prettier": "^3.10.1"
@@ -24,8 +25,10 @@
   "scripts": {
     "start": "node .",
     "debug": "nodemon --inspect .",
-    "lint": "eslint .",
-    "lint:fix": "eslint --fix ."
+    "lint": "npm run lint:js && npm run lint:unused-exports",
+    "lint:js": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "lint:unused-exports": "find-unused-exports"
   },
   "allowScripts": {
     "fsevents@2.3.3": true

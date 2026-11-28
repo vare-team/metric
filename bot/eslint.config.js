@@ -2,6 +2,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 
+// ignore unused exports default
 export default [
 	js.configs.recommended,
 	prettierRecommended,

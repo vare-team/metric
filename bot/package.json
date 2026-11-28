@@ -13,8 +13,10 @@
 	"scripts": {
 		"start": "node --unhandled-rejections=warn --experimental-specifier-resolution=node ..",
 		"debug": "nodemon --unhandled-rejections=warn --experimental-specifier-resolution=node .",
-		"lint": "eslint .",
-		"lint:fix": "eslint . --fix"
+		"lint": "npm run lint:js && npm run lint:unused-exports",
+		"lint:js": "eslint .",
+		"lint:fix": "eslint . --fix",
+		"lint:unused-exports": "find-unused-exports"
 	},
 	"dependencies": {
 		"canvas": "^3.2.3",
@@ -25,6 +27,7 @@
 		"eslint": "^10.15.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-prettier": "^5.5.7",
+		"find-unused-exports": "^10.0.0",
 		"globals": "^17.14.0",
 		"nodemon": "^3.1.14",
 		"prettier": "^3.10.1"

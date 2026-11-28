@@ -35,7 +35,7 @@ export default async function (interaction) {
  *
  * @type {Object<string, (function(): Promise<*>)|*>}
  */
-export const commands = {
+const commands = {
 	guilds_added: guildsAddedCommand,
 	guilds_removed: guildsRemovedCommand,
 	guilds_count: guildsCountCommand,

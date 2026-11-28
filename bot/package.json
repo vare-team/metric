@@ -11,8 +11,8 @@
 		"url": "https://github.com/MegaVasiliy007/metric.git"
 	},
 	"scripts": {
-		"start": "node --unhandled-rejections=warn --experimental-specifier-resolution=node ..",
-		"debug": "nodemon --unhandled-rejections=warn --experimental-specifier-resolution=node .",
+		"start": "node .",
+		"debug": "nodemon .",
 		"lint": "npm run lint:js && npm run lint:unused-exports",
 		"lint:js": "eslint .",
 		"lint:fix": "eslint . --fix",

@@ -3,7 +3,7 @@ import ready from './events/ready.js';
 import onInteractionCreate from './events/on-interaction-create.js';
 import log from './utils/log.js';
 
-process.on('unhandledRejection', (reason) => {
+process.on('unhandledRejection', reason => {
 	const message = reason instanceof Error ? reason.stack : reason;
 	log(`Unhandled Rejection: ${message}`);
 });
